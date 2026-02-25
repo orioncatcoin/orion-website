@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contract + Pools | ORION Cat Coin</title>
+    <meta
+      name="description"
+      content="Verified contract and liquidity references for ORION Cat Coin."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./config.js"></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body class="docs-page">
+    <div class="nebula nebula-a"></div>
+    <div class="nebula nebula-b"></div>
+    <div class="starfield"></div>
+
+    <div class="site-shell">
+      <header class="site-header glass">
+        <a class="brand" href="./index.html" aria-label="Back Home">
+          <span class="brand-title" data-bind="brand">ORION Cat Coin</span>
+          <span class="brand-sub">Contract + Pools</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a id="navStartHereLink" href="./start-here.html">Start Here</a>
+          <a id="navHowToBuyLink" href="./how-to-buy.html">How To Buy</a>
+          <a id="navAntiScamLink" href="./anti-scam.html">Anti-Scam</a>
+          <a id="navRiskLink" href="./risk.html">Risk</a>
+          <a id="navImpactLink" href="./impact.html">Impact</a>
+          <a href="./docs.html">Docs</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero hero-docs reveal">
+          <div class="hero-copy">
+            <p class="hero-chip">Verification Page</p>
+            <h1>Contract and Liquidity</h1>
+            <p>
+              Confirm addresses from this page only. Do not copy from reply threads, comment bots, or unknown DMs.
+            </p>
+            <div class="hero-cta">
+              <a id="contractPoolsBuyLink" class="btn btn-primary" href="#">Open DEX Pair</a>
+              <a id="contractPoolsStartHereLink" class="btn btn-secondary" href="./start-here.html">Start Here</a>
+              <a id="contractPoolsHowToBuyLink" class="btn btn-ghost" href="./how-to-buy.html">How To Buy</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Address Map</p>
+            <h2>Primary Trading References</h2>
+          </div>
+          <article class="glass prose-card">
+            <div class="data-table">
+              <div class="data-row">
+                <span>Network</span>
+                <span data-bind="chain">Base</span>
+              </div>
+              <div class="data-row">
+                <span>Token</span>
+                <span data-bind="ticker">ORCAT</span>
+              </div>
+              <div class="data-row">
+                <span>Token Contract</span>
+                <span class="mono" data-bind="contractAddress">TBD_AFTER_DEPLOY</span>
+              </div>
+              <div class="data-row">
+                <span>Primary Pool Address</span>
+                <span class="mono" data-bind="poolAddress">TBD_AFTER_DEPLOY</span>
+              </div>
+              <div class="data-row">
+                <span>Explorer</span>
+                <a id="contractPoolsExplorerLink" href="https://basescan.org" target="_blank" rel="noreferrer">BaseScan</a>
+              </div>
+              <div class="data-row">
+                <span>Primary DEX</span>
+                <a id="contractPoolsBuyLinkRow" href="#">Pool Link</a>
+              </div>
+              <div class="data-row">
+                <span>LP Lock Proof</span>
+                <a id="contractPoolsLpLockLink" href="#">Proof Link</a>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Pre-Trade Safety</p>
+            <h2>3 Required Checks</h2>
+          </div>
+          <article class="glass prose-card">
+            <ol>
+              <li>Copy contract only from this page.</li>
+              <li>Open DEX pair only from this page or Start Here.</li>
+              <li>Run a small test transaction first.</li>
+            </ol>
+            <p class="tiny-note">
+              Read risk disclosures:
+              <a id="contractPoolsRiskLink" href="./risk.html">Risk Page</a>
+            </p>
+          </article>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          <strong>Warning:</strong> if contract address differs by one character, do not trade.
+        </p>
+        <p><span data-bind="brand">ORION Cat Coin</span> Contract + Pools | <span id="yearLabel"></span></p>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Start Here | ORION Cat Coin</title>
+    <meta
+      name="description"
+      content="Official ORION Start Here page with verified contract, DEX links, docs, and anti-scam guidance."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./config.js"></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body class="docs-page">
+    <div class="nebula nebula-a"></div>
+    <div class="nebula nebula-b"></div>
+    <div class="starfield"></div>
+
+    <div class="site-shell">
+      <header class="site-header glass">
+        <a class="brand" href="./index.html" aria-label="Back Home">
+          <span class="brand-title" data-bind="brand">ORION Cat Coin</span>
+          <span class="brand-sub">Start Here</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a id="navStartHereLink" href="./start-here.html">Start Here</a>
+          <a id="navHowToBuyLink" href="./how-to-buy.html">How To Buy</a>
+          <a id="navAntiScamLink" href="./anti-scam.html">Anti-Scam</a>
+          <a id="navRiskLink" href="./risk.html">Risk</a>
+          <a id="navImpactLink" href="./impact.html">Impact</a>
+          <a href="./docs.html">Docs</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero hero-docs reveal">
+          <div class="hero-copy">
+            <p class="hero-chip">Official Link Hub</p>
+            <h1>Start Here: Verified ORION Links</h1>
+            <p>
+              If a link is not on this page, treat it as unverified. Always validate contract and pool addresses before
+              trading.
+            </p>
+            <div class="hero-cta">
+              <a id="startHereBuyLink" class="btn btn-primary" href="#">Buy ORCAT</a>
+              <a id="startHereHowToBuyLink" class="btn btn-secondary" href="./how-to-buy.html">How To Buy</a>
+              <a id="startHereDocsLink" class="btn btn-ghost" href="./docs.html">Docs</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Verified Data</p>
+            <h2>Network and Contract</h2>
+          </div>
+          <article class="glass prose-card">
+            <div class="data-table">
+              <div class="data-row">
+                <span>Network</span>
+                <span data-bind="chain">Base</span>
+              </div>
+              <div class="data-row">
+                <span>Token</span>
+                <span data-bind="ticker">ORCAT</span>
+              </div>
+              <div class="data-row">
+                <span>Token Contract</span>
+                <span class="mono" data-bind="contractAddress">TBD_AFTER_DEPLOY</span>
+              </div>
+              <div class="data-row">
+                <span>Primary Pool</span>
+                <span class="mono" data-bind="poolAddress">TBD_AFTER_DEPLOY</span>
+              </div>
+              <div class="data-row">
+                <span>Primary DEX</span>
+                <a id="startHereContractPoolsLink" href="./contract-and-pools.html">Contract + Pools</a>
+              </div>
+            </div>
+            <p class="tiny-note">
+              Verify every character. One-character mismatches are usually counterfeit contracts.
+            </p>
+          </article>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Critical Pages</p>
+            <h2>Launch Navigation</h2>
+          </div>
+          <div class="inline-links inline-links-wide">
+            <a id="startHereLaunchPlanLink" href="#">Launch Plan</a>
+            <a id="startHereArcadeLink" href="#">ORION Arcade</a>
+            <a id="startHereRiskLink" href="./risk.html">Risk</a>
+            <a id="startHereAntiScamLink" href="./anti-scam.html">Anti-Scam</a>
+            <a id="startHereImpactLink" href="./impact.html">Impact</a>
+          </div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Official Channels</p>
+            <h2>Community Links</h2>
+          </div>
+          <div class="social-grid">
+            <a id="startHereXLink" class="social-card glass" href="#">X / Twitter</a>
+            <a id="startHereInstagramLink" class="social-card glass" href="#">Instagram</a>
+            <a id="startHereTelegramLink" class="social-card glass" href="#">Telegram</a>
+            <a id="startHereDiscordLink" class="social-card glass" href="#">Discord</a>
+          </div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Security Rules</p>
+            <h2>Non-Negotiables</h2>
+          </div>
+          <article class="glass prose-card">
+            <ul class="checklist-list">
+              <li>Use only links from this page and official pinned posts.</li>
+              <li>Never share seed phrase or private key.</li>
+              <li>Ignore all DM wallet support requests.</li>
+              <li>Run small test transaction before larger swaps.</li>
+            </ul>
+          </article>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          <strong>Warning:</strong> Team members do not provide wallet support over DMs.
+        </p>
+        <p><span data-bind="brand">ORION Cat Coin</span> Start Here | <span id="yearLabel"></span></p>
+      </footer>
+    </div>
+  </body>
+</html>

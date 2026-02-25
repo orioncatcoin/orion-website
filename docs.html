@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ORION Docs | $ORCAT</title>
+    <meta
+      name="description"
+      content="Documentation overview for ORION Cat Coin ($ORCAT): token facts, buy flow, security posture, and official links."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./config.js"></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body class="docs-page">
+    <div class="nebula nebula-a"></div>
+    <div class="nebula nebula-b"></div>
+    <div class="starfield"></div>
+
+    <div class="site-shell">
+      <header class="site-header glass">
+        <a class="brand" href="./index.html" aria-label="Back Home">
+          <span class="brand-title" data-bind="brand">ORION Cat Coin</span>
+          <span class="brand-sub">Docs</span>
+        </a>
+        <nav class="site-nav" aria-label="Docs Navigation">
+          <a href="./index.html">Home</a>
+          <a id="docsStartHereLink" href="./start-here.html">Start Here</a>
+          <a id="docsHowToBuyLink" href="./how-to-buy.html">How To Buy</a>
+          <a id="docsAntiScamLink" href="./anti-scam.html">Anti-Scam</a>
+          <a id="docsContractPoolsLink" href="./contract-and-pools.html">Contract + Pools</a>
+          <a id="docsWhitepaperLink" href="#">Whitepaper</a>
+          <a id="docsFactSheetLink" href="#">Fact Sheet</a>
+          <a id="docsRiskLink" href="#">Risk</a>
+          <a id="docsImpactLink" href="./impact.html">Impact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero hero-docs reveal">
+          <div class="hero-copy">
+            <p class="hero-chip">Documentation Overview</p>
+            <h1>ORION Project Docs</h1>
+            <p>
+              This page summarizes core facts for contributors, community members, and partners reviewing ORION Cat
+              Coin.
+            </p>
+          </div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Project Identity</p>
+            <h2>What Is ORION?</h2>
+          </div>
+          <article class="glass prose-card">
+            <p>
+              ORION Cat Coin is a community meme coin brand with a fixed-supply ERC-20 token (<strong>$ORCAT</strong>)
+              on Base.
+            </p>
+            <p>
+              Brand naming remains ORION, while ticker selection uses ORCAT to reduce conflict and confusion with
+              previously established ORION/ORN identifiers in crypto markets.
+            </p>
+          </article>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Token Facts</p>
+            <h2>Quick Stats</h2>
+          </div>
+          <div class="stats-grid">
+            <article class="glass stat-box">
+              <h3>Chain</h3>
+              <p data-bind="chain">Base</p>
+            </article>
+            <article class="glass stat-box">
+              <h3>Standard</h3>
+              <p>ERC-20</p>
+            </article>
+            <article class="glass stat-box">
+              <h3>Total Supply</h3>
+              <p data-bind="supply">1,000,000,000</p>
+            </article>
+            <article class="glass stat-box">
+              <h3>Minting</h3>
+              <p data-bind="minting">Disabled</p>
+            </article>
+            <article class="glass stat-box">
+              <h3>Transfer Tax</h3>
+              <p data-bind="tax">0%</p>
+            </article>
+            <article class="glass stat-box">
+              <h3>Ticker</h3>
+              <p data-bind="ticker">ORCAT</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Trading Workflow</p>
+            <h2>How To Buy (Safe Flow)</h2>
+          </div>
+          <article class="glass prose-card">
+            <ol>
+              <li>Bridge funds to Base using a trusted bridge you control.</li>
+              <li>Connect wallet to your selected DEX front-end.</li>
+              <li>Use the verified ORCAT contract address before any swap action.</li>
+              <li>Swap WETH/USDC to ORCAT and verify token metadata in wallet.</li>
+              <li>Cross-check official links from this docs page before interacting with new URLs.</li>
+            </ol>
+          </article>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Security Model</p>
+            <h2>Operational Security Priorities</h2>
+          </div>
+          <div class="card-grid">
+            <article class="focus-card glass">
+              <h3>Contract Assurance</h3>
+              <p>External audit completion is required before launch gates move to full pass status.</p>
+            </article>
+            <article class="focus-card glass">
+              <h3>Custody Hardening</h3>
+              <p>Admin and treasury roles should be transferred to hardware-backed multisig custody.</p>
+            </article>
+            <article class="focus-card glass">
+              <h3>Game Abuse Controls</h3>
+              <p>Attested submissions, per-run caps, daily limits, and emergency pause are in place for arcade rewards.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Primary Documents</p>
+            <h2>Reference Links</h2>
+          </div>
+          <div class="inline-links inline-links-wide">
+            <a id="docsLaunchPlanLink" href="#">Launch Plan</a>
+            <a id="docsReadinessLink" href="#">Readiness Report</a>
+            <a id="docsLitepaperLink" href="#">Litepaper</a>
+            <a id="docsArcadeLink" href="#">Arcade App</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          <strong>Risk Notice:</strong> ORION is speculative and volatile. This documentation is informational, not
+          financial advice.
+        </p>
+        <p><span data-bind="brand">ORION Cat Coin</span> Docs | <span id="yearLabel"></span></p>
+      </footer>
+    </div>
+  </body>
+</html>

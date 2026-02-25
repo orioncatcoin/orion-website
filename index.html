@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ORION Cat Coin | $ORCAT</title>
+    <meta
+      name="description"
+      content="ORION Cat Coin ($ORCAT) combines meme culture with transparent on-chain accountability, game utility, and launch discipline."
+    />
+    <meta property="og:title" content="ORION Cat Coin | $ORCAT" />
+    <meta
+      property="og:description"
+      content="Meme energy with measurable accountability: fixed supply, cadence-verified operations, and Web3 arcade utility."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./config.js"></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="nebula nebula-a"></div>
+    <div class="nebula nebula-b"></div>
+    <div class="starfield"></div>
+
+    <header class="top-strip">
+      <p>
+        <strong>Launch Status:</strong> Engineering gates are passing. External security audit is the final blocker.
+      </p>
+    </header>
+
+    <div class="site-shell">
+      <header class="site-header glass">
+        <a class="brand" href="#top" aria-label="ORION Home">
+          <span class="brand-title" data-bind="brand">ORION Cat Coin</span>
+          <span class="brand-sub" data-bind="prefix">$ORCAT</span>
+        </a>
+
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+
+        <nav id="siteNav" class="site-nav" aria-label="Primary">
+          <a href="#story">Story</a>
+          <a href="#difference">Difference</a>
+          <a href="#token">Token</a>
+          <a href="#timeline">Timeline</a>
+          <a href="#ecosystem">Ecosystem</a>
+          <a id="navStartHereLink" href="./start-here.html">Start Here</a>
+          <a id="navHowToBuyLink" href="./how-to-buy.html">How To Buy</a>
+          <a id="navAntiScamLink" href="./anti-scam.html">Anti-Scam</a>
+          <a id="navRiskLink" href="./risk.html">Risk</a>
+          <a id="navImpactLink" href="./impact.html">Impact</a>
+          <a href="#behavior">Behavior</a>
+          <a href="#faq">FAQ</a>
+          <a id="navDocsLink" href="./docs.html">Docs</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero reveal">
+          <div class="hero-copy">
+            <p class="hero-chip">Brand: ORION | Ticker: <span data-bind="ticker">ORCAT</span></p>
+            <h1>Meme Culture, <span class="ink">Accountable Execution.</span></h1>
+            <p>
+              ORION Cat Coin is a community-first project built for visibility: fixed-supply token design, cadence-aware
+              treasury logic, and a playable Web3 arcade utility layer.
+            </p>
+            <div class="hero-cta">
+              <a id="startHereNavCtaLink" class="btn btn-primary" href="./start-here.html">Start Here</a>
+              <a id="heroWhitepaperLink" class="btn btn-primary" href="#">Read Whitepaper</a>
+              <a id="heroArcadeLink" class="btn btn-secondary" href="#">Play ORION Arcade</a>
+              <a id="heroDexLink" class="btn btn-ghost" href="#">Buy on DEX</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel glass">
+            <img
+              src="../01-Brand/assets/orion-avatar-crop.png"
+              alt="ORION Cat mascot"
+              class="hero-avatar"
+            />
+            <dl class="hero-stats">
+              <div>
+                <dt>Chain</dt>
+                <dd data-bind="chain">Base</dd>
+              </div>
+              <div>
+                <dt>Supply</dt>
+                <dd data-bind="supply">1,000,000,000</dd>
+              </div>
+              <div>
+                <dt>Transfer Tax</dt>
+                <dd data-bind="tax">0%</dd>
+              </div>
+              <div>
+                <dt>Minting</dt>
+                <dd data-bind="minting">Disabled</dd>
+              </div>
+            </dl>
+          </aside>
+        </section>
+
+        <section id="story" class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Origin Story</p>
+            <h2>Orion The Crypto Kitty</h2>
+          </div>
+          <article class="story-shell glass">
+            <div class="story-copy">
+              <p>
+                Orion started as a hungry alley cat under a cold night sky. Every day was a search for one more meal,
+                and every corner had another stray cat or dog in the same fight.
+              </p>
+              <p>
+                The dream became simple and huge at the same time: build a movement big enough that no street animal
+                has to sleep hungry. ORION is that movement, turned into code, community, and transparent action.
+              </p>
+              <p>
+                That is why this project ties culture to accountability. ORION Arcade drives engagement, the rescue
+                vault routes donations, and community governance helps decide where help is needed most.
+              </p>
+              <p class="story-quote">
+                "From one full bowl to millions. Feed cats. Feed dogs. Prove every step."
+              </p>
+            </div>
+            <div class="story-pillars">
+              <div class="story-pillar">
+                <h3>The Dream</h3>
+                <p>Feed stray cats and dogs across countries through recurring, auditable support cycles.</p>
+              </div>
+              <div class="story-pillar">
+                <h3>The Engine</h3>
+                <p>Gas round-up donations, governance voting, and transparent impact reporting.</p>
+              </div>
+              <div class="story-pillar">
+                <h3>The Standard</h3>
+                <p>No hidden promises. Published addresses, proof links, and clear risk disclosures.</p>
+              </div>
+              <div class="story-cta">
+                <a id="storyImpactLink" class="btn btn-primary" href="./impact.html">See Impact Model</a>
+                <a id="storyRescueLink" class="btn btn-secondary" href="#">Open Rescue Governance</a>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="metric-grid reveal">
+          <article class="metric-card glass">
+            <h3>Trust-Minimal Token Core</h3>
+            <p>Fixed supply, 0% transfer tax, and disabled minting as baseline token guarantees.</p>
+          </article>
+          <article class="metric-card glass">
+            <h3>Proof-of-Cadence Treasury</h3>
+            <p>Treasury releases can pause automatically when reporting cadence becomes stale.</p>
+          </article>
+          <article class="metric-card glass">
+            <h3>Web3 Arcade Utility</h3>
+            <p>On-chain leaderboard, rewards, and anti-abuse controls tied to gameplay performance.</p>
+          </article>
+          <article class="metric-card glass">
+            <h3>Launch Gate Discipline</h3>
+            <p>No-Go by default until objective launch checks are passing and evidence is published.</p>
+          </article>
+        </section>
+
+        <section id="difference" class="section reveal">
+          <div class="section-head">
+            <p class="kicker">What Makes ORION Different</p>
+            <h2>Not Just Another Cat Coin</h2>
+          </div>
+          <div class="card-grid">
+            <article class="focus-card glass">
+              <h3>1. Proof-of-Cadence Accountability</h3>
+              <p>
+                Core protocol logic anchors treasury behavior to transparent reporting cadence, so execution quality is
+                visible, not implied.
+              </p>
+            </article>
+            <article class="focus-card glass">
+              <h3>2. Reliability Bond Layer</h3>
+              <p>
+                Operator reliability is enforced by a slashable bond model. Stale behavior has explicit financial
+                consequences.
+              </p>
+            </article>
+            <article class="focus-card glass">
+              <h3>3. Utility Through Play</h3>
+              <p>
+                ORION Arcade combines score attestations, rate limits, reward caps, and now daily throttles plus pause
+                controls for resilient game-based utility.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="token" class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Token Surface</p>
+            <h2>Token Snapshot</h2>
+          </div>
+          <div class="token-wrap">
+            <article class="token-main glass">
+              <h3>Contract</h3>
+              <p id="contractAddress" class="mono" data-bind="contractAddress">TBD_AFTER_DEPLOY</p>
+              <button id="copyContractBtn" class="btn btn-secondary" type="button">Copy Contract</button>
+              <p id="copyToast" class="tiny-note" role="status" aria-live="polite"></p>
+            </article>
+
+            <article class="token-side glass">
+              <h3>Distribution Framework</h3>
+              <ul>
+                <li>Liquidity and market depth allocation</li>
+                <li>Community rewards and ecosystem incentives</li>
+                <li>Treasury runway with cadence-aware policy</li>
+                <li>Team allocation with vesting requirements</li>
+              </ul>
+              <div class="inline-links">
+                <a id="factSheetLink" href="#">Fact Sheet</a>
+                <a id="litepaperLink" href="#">Litepaper</a>
+                <a id="tokenHowToBuyLink" href="./how-to-buy.html">How To Buy</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="timeline" class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Execution Plan</p>
+            <h2>Launch Timeline (Target)</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item glass">
+              <p class="timeline-date">February 22, 2026</p>
+              <h3>Readiness Baseline</h3>
+              <p>Contracts and tests are passing. Launch gates are active with audit checkpoint pending.</p>
+            </article>
+            <article class="timeline-item glass">
+              <p class="timeline-date">March 1-9, 2026</p>
+              <h3>Security Finalization</h3>
+              <p>External audit completion, remediation proof, and formal gate re-run for Go/No-Go.</p>
+            </article>
+            <article class="timeline-item glass">
+              <p class="timeline-date">March 10-16, 2026</p>
+              <h3>Dress Rehearsal</h3>
+              <p>Final role custody transfer, testnet simulation, and launch-runbook rehearsal.</p>
+            </article>
+            <article class="timeline-item glass">
+              <p class="timeline-date">March 23, 2026 (Target)</p>
+              <h3>Mainnet Launch Window</h3>
+              <p>Deploy, verify, publish address map, and announce only after all gates pass.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="ecosystem" class="section reveal">
+          <div class="section-head">
+            <p class="kicker">ORION System</p>
+            <h2>Ecosystem Stack</h2>
+          </div>
+          <div class="card-grid">
+            <article class="focus-card glass">
+              <h3>Protocol Layer</h3>
+              <p>Token, treasury, rewards, governor, and reliability bond compose the on-chain foundation.</p>
+            </article>
+            <article class="focus-card glass">
+              <h3>Game Layer</h3>
+              <p>ORION Arcade delivers utility through on-chain score submission and reward claim mechanics.</p>
+            </article>
+            <article class="focus-card glass">
+              <h3>Media Layer</h3>
+              <p>Story bible, social pipeline, and content cadence keep project communication consistent.</p>
+            </article>
+          </div>
+
+          <div class="inline-links inline-links-wide">
+            <a id="launchPlanLink" href="#">Launch Plan</a>
+            <a id="readinessLink" href="#">Readiness Report</a>
+            <a id="docsLink" href="./docs.html">Docs Hub</a>
+          </div>
+        </section>
+
+        <section id="behavior" class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Behavior Engine</p>
+            <h2>Audience Momentum Console</h2>
+          </div>
+
+          <div class="behavior-deck glass">
+            <div class="behavior-controls">
+              <label for="behaviorHeat">Momentum Index</label>
+              <input id="behaviorHeat" type="range" min="0" max="100" value="56" />
+              <p class="tiny-note">Current Heat: <span id="behaviorHeatLabel">56</span>/100</p>
+
+              <label for="behaviorMode">Campaign Mode</label>
+              <select id="behaviorMode">
+                <option value="ignite">Ignite (high-energy launch)</option>
+                <option value="stabilize">Stabilize (trust-building cadence)</option>
+                <option value="convert">Convert (holder activation)</option>
+              </select>
+            </div>
+
+            <article class="behavior-output">
+              <h3 id="behaviorHeadline">Ignite mode with medium-high heat.</h3>
+              <p id="behaviorSummary">
+                Primary strategy: high-frequency short-form clips + proof-driven updates to maintain attention while
+                keeping trust signals visible.
+              </p>
+              <p id="behaviorScenarioNote" class="tiny-note">
+                Scenario pulse: medium-risk growth cycle with trust-preserving cadence anchors.
+              </p>
+              <div class="behavior-actions">
+                <button id="behaviorScenarioBtn" class="btn btn-secondary" type="button">Generate New Scenario</button>
+                <button id="behaviorCopyBriefBtn" class="btn btn-secondary" type="button">Copy Strategy Brief</button>
+              </div>
+              <div id="behaviorSteps" class="behavior-steps"></div>
+            </article>
+          </div>
+
+          <div class="behavior-metrics glass">
+            <article class="behavior-metric">
+              <div class="behavior-metric-top">
+                <span>Reach</span>
+                <span id="behaviorReachLabel">0</span>
+              </div>
+              <div class="behavior-track"><div id="behaviorReachBar" class="behavior-fill behavior-fill-reach"></div></div>
+            </article>
+            <article class="behavior-metric">
+              <div class="behavior-metric-top">
+                <span>Trust</span>
+                <span id="behaviorTrustLabel">0</span>
+              </div>
+              <div class="behavior-track"><div id="behaviorTrustBar" class="behavior-fill behavior-fill-trust"></div></div>
+            </article>
+            <article class="behavior-metric">
+              <div class="behavior-metric-top">
+                <span>Conversion</span>
+                <span id="behaviorConversionLabel">0</span>
+              </div>
+              <div class="behavior-track"><div id="behaviorConversionBar" class="behavior-fill behavior-fill-conversion"></div></div>
+            </article>
+          </div>
+
+          <div class="behavior-search glass">
+            <label for="behaviorSearchInput">Search activation patterns</label>
+            <div id="behaviorTagFilters" class="behavior-tag-filters"></div>
+            <input
+              id="behaviorSearchInput"
+              type="text"
+              placeholder="Try: reels, trust, launch, game, retention..."
+            />
+            <div id="behaviorSearchResults" class="behavior-results"></div>
+          </div>
+        </section>
+
+        <section id="community" class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Official Channels</p>
+            <h2>Community and Social</h2>
+          </div>
+          <div class="social-grid">
+            <a id="xLink" class="social-card glass" href="#">X / Twitter</a>
+            <a id="instagramLink" class="social-card glass" href="#">Instagram</a>
+            <a id="telegramLink" class="social-card glass" href="#">Telegram</a>
+            <a id="discordLink" class="social-card glass" href="#">Discord</a>
+          </div>
+        </section>
+
+        <section id="faq" class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Clarity First</p>
+            <h2>FAQ</h2>
+          </div>
+          <div class="faq-wrap">
+            <details class="glass">
+              <summary>Why is the ticker ORCAT instead of ORION?</summary>
+              <p>
+                ORION and ORN are already widely used in crypto listings. ORCAT reduces ticker confusion while preserving
+                ORION as the public-facing brand.
+              </p>
+            </details>
+            <details class="glass">
+              <summary>Is this financial advice?</summary>
+              <p>No. ORION is a speculative token project. Always do independent research and risk management.</p>
+            </details>
+            <details class="glass">
+              <summary>What needs to happen before full launch?</summary>
+              <p>
+                External audit completion, final custody hardening, and all launch gates passing with published evidence.
+              </p>
+            </details>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          <strong>Risk Notice:</strong> Digital assets are volatile. Never deploy capital you cannot afford to lose.
+        </p>
+        <p>
+          <span data-bind="brand">ORION Cat Coin</span> | <span data-bind="prefix">$ORCAT</span> | <span id="yearLabel"></span>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

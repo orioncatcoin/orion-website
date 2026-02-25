@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Impact | ORION Cat Coin</title>
+    <meta
+      name="description"
+      content="ORION Cat Rescue impact and governance page overview."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./config.js"></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body class="docs-page">
+    <div class="nebula nebula-a"></div>
+    <div class="nebula nebula-b"></div>
+    <div class="starfield"></div>
+
+    <div class="site-shell">
+      <header class="site-header glass">
+        <a class="brand" href="./index.html" aria-label="Back Home">
+          <span class="brand-title" data-bind="brand">ORION Cat Coin</span>
+          <span class="brand-sub">Impact</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a id="navStartHereLink" href="./start-here.html">Start Here</a>
+          <a id="navHowToBuyLink" href="./how-to-buy.html">How To Buy</a>
+          <a id="navAntiScamLink" href="./anti-scam.html">Anti-Scam</a>
+          <a id="navRiskLink" href="./risk.html">Risk</a>
+          <a id="navImpactLink" href="./impact.html">Impact</a>
+          <a href="./docs.html">Docs</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero hero-docs reveal">
+          <div class="hero-copy">
+            <p class="hero-chip">Rescue Governance</p>
+            <h1>ORION Cat Rescue Impact</h1>
+            <p>
+              ORION routes donations through transparent governance workflows where country priority and recipient splits
+              are auditable.
+            </p>
+            <div class="hero-cta">
+              <a id="impactRescueLink" class="btn btn-primary" href="#">Open Rescue Governance</a>
+              <a id="impactStartHereLink" class="btn btn-secondary" href="./start-here.html">Start Here</a>
+              <a id="impactDocsLink" class="btn btn-ghost" href="./docs.html">Docs</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Impact Reports</p>
+            <h2>Monthly Reporting Template</h2>
+          </div>
+          <article class="glass prose-card">
+            <ul class="checklist-list">
+              <li>Reporting period (UTC date range)</li>
+              <li>Total donations received (token + native)</li>
+              <li>Countries funded and rationale</li>
+              <li>Recipient split summary by country</li>
+              <li>Evidence links (tx hashes, receipts, partner confirmations)</li>
+              <li>Open issues and next-cycle priorities</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Allocation Model</p>
+            <h2>How Funds Move</h2>
+          </div>
+          <div class="card-grid">
+            <article class="focus-card glass">
+              <h3>1. Donations</h3>
+              <p>Community sends token or native donations through rescue vault and allocator flow.</p>
+            </article>
+            <article class="focus-card glass">
+              <h3>2. Voting</h3>
+              <p>Holders vote country priority and approved recipient split distributions.</p>
+            </article>
+            <article class="focus-card glass">
+              <h3>3. Distribution</h3>
+              <p>Payouts execute with on-chain events and fallback routing controls.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <p class="kicker">Trust Controls</p>
+            <h2>Safety and Compliance Notes</h2>
+          </div>
+          <article class="glass prose-card">
+            <ul class="checklist-list">
+              <li>Recipient registry governance is transparent and role-gated.</li>
+              <li>Distribution rounds use explicit split logic and event evidence.</li>
+              <li>Fallback routing protects against unresolved split conditions.</li>
+              <li>Risk disclosures remain active for all fundraising and donation flows.</li>
+            </ul>
+            <p class="tiny-note">
+              Review risk disclosures:
+              <a id="impactRiskLink" href="./risk.html">Risk Page</a>
+            </p>
+          </article>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          <strong>Impact Promise:</strong> publish receipts and unresolved issues with the same cadence as wins.
+        </p>
+        <p><span data-bind="brand">ORION Cat Coin</span> Impact | <span id="yearLabel"></span></p>
+      </footer>
+    </div>
+  </body>
+</html>
