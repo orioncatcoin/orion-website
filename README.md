@@ -38,3 +38,24 @@ Then open:
 3. Replace docs links with your hosted URLs if not serving from this repo structure.
 4. Verify social handles in `config.js`.
 5. Recheck risk text against your legal policy.
+
+## GitHub + Vercel Deploy
+Create a repo under the `orioncatcoin` org and push:
+
+```bash
+gh auth login
+gh repo create orioncatcoin/orion-website --public --source . --remote origin --push
+```
+
+Then deploy to Vercel:
+
+```bash
+vercel login
+vercel --prod
+```
+
+When prompted:
+- Set scope/team to your ORION Vercel team.
+- Keep project root as this folder (`LAUNCH-KIT/03-Website`).
+- Build command: none
+- Output directory: `.`
